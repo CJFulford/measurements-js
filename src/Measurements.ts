@@ -2,7 +2,8 @@ import {AreaUnit} from "./AreaUnit";
 import {LengthUnit} from "./LengthUnit";
 import {floatsEqual} from "./Helpers";
 import numeral from "numeral";
-import {toNumber} from "lodash";
+import lodash from "lodash";
+const {toNumber} = lodash;
 import {VolumeUnit} from "./VolumeUnit";
 import {AngleUnit} from "./AngleUnit";
 

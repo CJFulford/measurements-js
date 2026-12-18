@@ -134,7 +134,8 @@ function floatsEqual(a, b, precision = 5) {
 
 // src/Abstracts.ts
 import numeral from "numeral";
-import { toNumber } from "lodash";
+import lodash from "lodash";
+const { toNumber } = lodash;
 var AbstractMeasurement = class {
   constructor(value) {
     this.value = toNumber(value);
